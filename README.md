@@ -149,11 +149,9 @@ The main objectives were to gain practical experience in:
 
 Droppy is an educational simulation and is not intended for real-world commercial food delivery or payment processing.
 
-## Author
 
 ## Authors
 
 - **Nazar Popovych** — [@Dexawiz](https://github.com/Dexawiz)
 - **Veronika Baškovská** — [@c0nfusedf0x](https://github.com/c0nfusedf0x)
 
-GitHub: [@Dexawiz](https://github.com/Dexawiz)
